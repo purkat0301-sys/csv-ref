@@ -1,0 +1,4 @@
+4 child row(s), 3 parent row(s): 2 error(s), 1 warning(s)
+  SO-109: error: orphan: lines.csv row 2: not in orders.csv
+  child: error: empty-child-key: lines.csv row 4: key is empty
+  SO-102: warning: unused-parent: present in orders.csv, unused in lines.csv

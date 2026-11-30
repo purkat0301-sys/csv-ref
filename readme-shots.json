@@ -1,0 +1,18 @@
+{
+  "shots": [
+    {
+      "output": "docs/messy.svg",
+      "command": ["csv-ref", "examples/lines.csv", "--parent", "examples/orders.csv"],
+      "expect_exit": 1,
+      "cols": 110,
+      "title": "csv-ref examples/lines.csv --parent examples/orders.csv"
+    },
+    {
+      "output": "docs/clean.svg",
+      "command": ["csv-ref", "examples/lines-clean.csv", "--parent", "examples/orders-clean.csv"],
+      "expect_exit": 0,
+      "cols": 80,
+      "title": "csv-ref examples/lines-clean.csv --parent examples/orders-clean.csv"
+    }
+  ]
+}
